@@ -1,0 +1,2 @@
+-- Seed data skeleton
+-- Add initial admin account and base configuration here.

@@ -1,0 +1,10 @@
+{
+  "name": "eas-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EAS NestJS backend architecture skeleton",
+  "scripts": {
+    "start": "echo Backend skeleton only",
+    "lint": "echo Add linter later"
+  }
+}

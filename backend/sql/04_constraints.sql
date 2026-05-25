@@ -1,0 +1,2 @@
+-- Constraints skeleton
+-- Add ALTER TABLE constraints/checks here.

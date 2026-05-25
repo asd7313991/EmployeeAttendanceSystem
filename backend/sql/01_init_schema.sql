@@ -1,0 +1,2 @@
+-- Schema initialization skeleton
+-- Add CREATE DATABASE and CREATE TABLE statements here.

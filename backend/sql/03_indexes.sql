@@ -1,0 +1,2 @@
+-- Index script skeleton
+-- Add CREATE INDEX statements here.

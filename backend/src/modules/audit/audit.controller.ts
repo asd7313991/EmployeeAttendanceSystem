@@ -1,0 +1,16 @@
+// 职责：关键行为审计记录与审计查询控制器。
+// 输入：HTTP 请求参数、路径参数、查询参数与当前用户上下文。
+// 输出：统一响应结构（code/message/requestId/data）。
+// 依赖接口：GET /audit/logs。
+import { Controller } from '@nestjs/common';
+
+@Controller('audit')
+export class AuditController {
+  // 待实现接口：按接口文档完成关键行为审计记录与审计查询相关路由与参数校验。
+}
+
+
+
+
+
+
